@@ -1,0 +1,18 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "i2c_bus.c"
+        "bme280.c"
+        "sensor_bme280.c"
+        "fan_led.c"
+        "oled_display.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        esp_driver_gpio
+        esp_driver_ledc
+        esp_driver_i2c
+        esp_lcd
+        esp_lvgl_port
+        lvgl
+)
